@@ -1,6 +1,6 @@
 # RH Phone design proposal
 
-[简体中文](DESIGN.zh-CN.md) · [Overview](../README.md)
+[简体中文](DESIGN.zh-CN.md) · [Overview](../README.md) · [Discuss](https://github.com/RoshutsuH-Community/RH-Phone/discussions) · [CC BY-NC-SA 4.0](../LICENSES/CC-BY-NC-SA-4.0.txt)
 
 ## When does an item need an app?
 

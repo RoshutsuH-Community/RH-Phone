@@ -1,8 +1,8 @@
 # RH Phone
 
-[简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Discussions](https://github.com/RoshutsuH-Community/RH-Phone/discussions) · [Contribute](CONTRIBUTING.md) · [Docs · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)
 
-> **Design discussion for Roshutsu & H.** Community proposal. This repository contains design notes only. No installable plugin or stable API is available here.
+> **Design phase · Roshutsu & H.** This is the project repository for the future mod. We are publishing the design first. There is no installable plugin or stable API here yet.
 
 **Give your mod an app.** A shop listing can appear on the phone through Core. A setting can appear through Mod Manager. A dedicated remote, camera or quest journal can register its own icon and pages.
 
@@ -28,3 +28,11 @@ Core and Mod Manager are peer foundations. Authors can use either without the ph
 | [RH Phone](https://github.com/RoshutsuH-Community/RH-Phone) | App host built on Core with Mod Manager integration · 依赖核心框架，对接模组管理 |
 
 Questions, counterexamples and design changes are welcome in English or Chinese. [How to contribute](CONTRIBUTING.md).
+
+## Documentation license
+
+The original project notes, design drafts and proposal template are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share, translate and adapt them for noncommercial purposes. Credit the authors, link the source and license, retain notices and indicate changes. Shared adaptations must follow the ShareAlike terms. See the [full license](LICENSES/CC-BY-NC-SA-4.0.txt).
+
+Example credit — [RH-Phone contributors, RoshutsuH-Community](https://github.com/RoshutsuH-Community/RH-Phone), CC BY-NC-SA 4.0, translated with additional examples.
+
+This grant covers the original documentation only. The game, mod software, third-party assets and linked material retain their respective rights.

@@ -1,6 +1,6 @@
 # 游戏手机设计草案
 
-[English](DESIGN.md) · [项目首页](../README.zh-CN.md)
+[English](DESIGN.md) · [项目首页](../README.zh-CN.md) · [讨论区](https://github.com/RoshutsuH-Community/RH-Phone/discussions) · [CC BY-NC-SA 4.0](../LICENSES/CC-BY-NC-SA-4.0.txt)
 
 ## 装一件装备，什么时候需要写 App？
 
